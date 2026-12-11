@@ -1,0 +1,54 @@
+[
+    {
+        "category": "상의",
+        "name": "흰색 반팔 티셔츠"
+    },
+    {
+        "category": "상의",
+        "name": "검은색 긴팔 티셔츠"
+    },
+    {
+        "category": "상의",
+        "name": "회색 맨투맨"
+    },
+    {
+        "category": "상의",
+        "name": "네이비 후드티"
+    },
+    {
+        "category": "하의",
+        "name": "검정 청바지"
+    },
+    {
+        "category": "하의",
+        "name": "연청바지"
+    },
+    {
+        "category": "하의",
+        "name": "검정 와이드 슬랙스"
+    },
+    {
+        "category": "하의",
+        "name": "회색 트레이닝 바지"
+    },
+    {
+        "category": "외투",
+        "name": "검정 패딩"
+    },
+    {
+        "category": "외투",
+        "name": "집업 후드"
+    },
+    {
+        "category": "외투",
+        "name": "네이비 바시티 자켓"
+    },
+    {
+        "category": "신발",
+        "name": "흰색 운동화"
+    },
+    {
+        "category": "신발",
+        "name": "검정 운동화"
+    }
+]
