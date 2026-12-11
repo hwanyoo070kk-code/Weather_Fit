@@ -1,6 +1,9 @@
 
 import streamlit as st
 
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
 from weather import get_weather
 from recommendation import recommend_outfit
 from wardrobe import load_wardrobe, add_item, delete_item
@@ -65,6 +68,26 @@ st.set_page_config(
 
 
 st.title("🌤️ Weather Fit")
+
+
+# 현재 날짜 및 실시간 시계
+@st.fragment(run_every="1s")
+def show_clock():
+    now = datetime.now(ZoneInfo("Asia/Seoul"))
+
+    weekdays = ["월", "화", "수", "목", "금", "토", "일"]
+
+    date_text = now.strftime("%Y년 %m월 %d일")
+    weekday = weekdays[now.weekday()]
+    time_text = now.strftime("%H:%M:%S")
+
+    col1, col2 = st.columns(2)
+
+    col1.metric("📅 오늘의 날짜", f"{date_text} ({weekday})")
+    col2.metric("🕒 현재 시간", time_text)
+
+show_clock()
+
 
 st.markdown("""
 ### 오늘 날씨에 가장 잘 어울리는 옷차림은?
